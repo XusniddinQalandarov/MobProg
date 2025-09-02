@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/macstore.uz/Documents/projects/uni/MobProg/output/index'
+relocations:     []
+...
